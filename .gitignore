@@ -1,0 +1,30 @@
+# Scraped datasets, databases, raw HTML caches & downloaded CV images
+data/
+data_*_test/
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.html.gz
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.pdf
+
+# Python / Jupyter / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

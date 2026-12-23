@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aqar-Pulse - Graduation Project Validation Brief</title>
+<style>
+  @page { size: A4; margin: 12mm 15mm 12mm 15mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Calibri, Arial, sans-serif;
+    color: #1e293b;
+    line-height: 1.37;
+    font-size: 9.5pt;
+    margin: 0;
+  }
+  table, .verdict-box, .flow { break-inside: avoid; }
+  .header {
+    border-bottom: 2.5px solid #1e3a8a;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+  }
+  .dept {
+    font-size: 8.6pt;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: #1d4ed8;
+  }
+  h1 {
+    font-size: 14.6pt;
+    color: #0f172a;
+    margin: 3px 0 7px 0;
+    line-height: 1.24;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 9.2pt;
+    color: #334155;
+    background: #f8fafc;
+    border-left: 3.5px solid #1d4ed8;
+    padding: 6px 10px;
+  }
+  h2 {
+    font-size: 11.2pt;
+    color: #1e3a8a;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 2px;
+    margin: 11px 0 5px 0;
+  }
+  h3 {
+    font-size: 9.8pt;
+    color: #0f172a;
+    margin: 7px 0 3px 0;
+  }
+  p { margin: 4px 0; text-align: justify; }
+  ul, ol { margin: 3px 0 5px 18px; padding: 0; }
+  li { margin-bottom: 2.5px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6px 0 8px 0;
+    font-size: 8.9pt;
+  }
+  th {
+    background: #1e3a8a;
+    color: #ffffff;
+    text-align: left;
+    padding: 4.5px 7px;
+    font-weight: 600;
+  }
+  td {
+    border: 1px solid #cbd5e1;
+    padding: 4px 7px;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: #f8fafc; }
+  .num { text-align: right; white-space: nowrap; }
+  .verdict-box {
+    display: flex;
+    gap: 8px;
+    margin: 6px 0;
+  }
+  .v-card {
+    flex: 1;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 5px 8px;
+    background: #f8fafc;
+    font-size: 8.9pt;
+  }
+  .v-opp { border-top: 3px solid #059669; }
+  .v-fair { border-top: 3px solid #2563eb; }
+  .v-over { border-top: 3px solid #dc2626; }
+  .flow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    margin: 7px 0 8px 0;
+    font-size: 8.4pt;
+    text-align: center;
+  }
+  .flow .step {
+    flex: 1;
+    background: #eff6ff;
+    border: 1px solid #93c5fd;
+    border-radius: 4px;
+    padding: 4.5px 4px;
+    font-weight: 600;
+    color: #1e3a8a;
+  }
+  .flow .arrow { color: #64748b; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="dept">Graduation Project Validation Brief &mdash; Data Science Department (Class of 2027)</div>
+  <h1>Aqar-Pulse: Explainable Fair-Price Classification, Fraud Detection &amp; Finishing Assessment for Greater Cairo&rsquo;s New Urban Communities</h1>
+  <div class="meta">
+    <div><strong>Academic Supervisor:</strong> Prof. Dr. Wael</div>
+    <div><strong>Team:</strong> [Insert Team Member Names &amp; IDs]</div>
+    <div><strong>Date:</strong> December 2026</div>
+  </div>
+</div>
+
+<h2>1. Executive Summary (Abstract)</h2>
+<p>
+  Nominal property asking prices on Egyptian portals are heavily distorted by long-term developer installment markups, deceptive broker &ldquo;bait ads&rdquo; (entering the upfront down payment as the total price), unstated renovation liabilities, and stale or duplicate listings. Predicting a single raw asking price is therefore unreliable for buyers and investors. Following strategic guidance from <strong>Prof. Dr. Wael</strong>, <strong>Aqar-Pulse</strong> reframes property valuation from raw price regression into an explainable <strong>Decision-Intelligence System</strong> whose primary output classifies any residential listing across <strong>Greater Cairo&rsquo;s New Urban Communities (East &amp; West Cairo)</strong> into one of three clear verdicts: <strong>Opportunity</strong>, <strong>Fair</strong>, or <strong>Overestimated</strong>. Around this core verdict, the system integrates three analytical modules: (1) <strong>Fraud &amp; Bait-Ad Anomaly Detection</strong>, (2) <strong>Computer Vision Interior Finishing Classification</strong> on CLIP-verified indoor room photos, and (3) <strong>Location &amp; Rental-Yield Zone Profiling</strong> to highlight promising areas (<em>&#1605;&#1606;&#1575;&#1591;&#1602; &#1608;&#1575;&#1593;&#1583;&#1577;</em>). Backed by a completed, schema-validated production dataset of <strong>8,197 listings</strong> (7,135 for sale + 1,062 rental benchmarks, with <strong>99.3% verified GPS coverage</strong>), the models will be served via a bilingual <strong>Telegram Assistant</strong> grounded strictly in deterministic ML tools.
+</p>
+
+<h2>2. Problem Statement, Explicit Geographic Scope &amp; Research Questions</h2>
+<ul>
+  <li><strong>Installment vs. Cash Distortion:</strong> Developer 7&ndash;10 year schedules carry 40%&ndash;100%+ nominal markups over equivalent cash resales due to inflation and opportunity cost.</li>
+  <li><strong>Broker Bait Ads &amp; Stale Listings:</strong> Brokers routinely post the down payment inside the total-price field, tag installment ads as cash, or leave stale inflation-outdated ads online (&gt;120 days).</li>
+  <li><strong>Hidden Finishing Liabilities:</strong> Identical-area units differ substantially in true cost across <em>Unfinished/Semi-Finished</em>, <em>Finished</em>, and <em>Furnished</em> tiers, yet ~38% of ads omit structured finishing status.</li>
+  <li><strong>Defense-Ready Geographic Scope:</strong> To prevent uncalibrated extrapolation onto historic inner-city street apartments, Aqar-Pulse is explicitly scoped to <strong>Greater Cairo&rsquo;s 9 New Urban Communities</strong>: <em>New Cairo, Al Rehab, Madinaty, Mostakbal City, El Shorouk, New Heliopolis, New Administrative Capital, Sheikh Zayed (incl. New Zayed), and 6th of October (incl. October Gardens)</em>. Out-of-scope central districts (<em>e.g., Maadi, Nasr City, Zamalek</em>) are politely flagged as out-of-coverage by the bot rather than guessed.</li>
+</ul>
+
+<h3>Research Questions</h3>
+<ol>
+  <li><strong>RQ1 (Deal Verdict):</strong> Can gradient-boosted quantile regression with hierarchical compound shrinkage on NPV-normalized prices classify listings into <em>Opportunity / Fair / Overestimated</em> more accurately than compound-median rules under both 5-Fold and <code>GroupKFold</code> validation?</li>
+  <li><strong>RQ2 (Fraud Detection):</strong> How effectively do anomaly models (Isolation Forest, LOF, and price-model residuals) identify bait ads on a manually audited ground-truth sample?</li>
+  <li><strong>RQ3 (Visual Finishing):</strong> After filtering out 3D renders and exteriors via zero-shot CLIP, does transfer learning on real indoor room photos accurately classify missing finishing tiers and improve valuation accuracy?</li>
+</ol>
+
+<h2>3. Validated Data Foundation, Forensic Safeguards &amp; Ethics</h2>
+<p>
+  Our Python pipeline strictly separates <strong>raw data collection</strong> from <strong>feature engineering</strong> (preventing pre-split label leakage), enforces zero silent imputation, and automatically quarantines commercial, malformed, or stale (&gt;120-day) records.
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Portal Source</th>
+      <th>Market Role &amp; Quality Safeguards</th>
+      <th class="num">Sale Rows</th>
+      <th class="num">Rent Rows</th>
+      <th class="num">Total Validated</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Property Finder EG</strong></td>
+      <td>Brokerage resales, primary units &amp; <strong>real rental benchmarks</strong>; exact unit GPS pins (100%); stale ads (&gt;120d) quarantined</td>
+      <td class="num">4,000</td>
+      <td class="num">1,062</td>
+      <td class="num"><strong>5,062</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Nawy</strong></td>
+      <td>Primary developer &amp; resale inventory; structured payment plans &amp; finishing; verified compound GPS (98.1%); 3D <code>/brochure_images/</code> stripped (0 remaining)</td>
+      <td class="num">3,135</td>
+      <td class="num">0</td>
+      <td class="num"><strong>3,135</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Total Production Set</strong></td>
+      <td><strong>9 East/West New Urban Communities &middot; 895 Compounds &middot; 99.3% Verified GPS</strong></td>
+      <td class="num"><strong>7,135</strong></td>
+      <td class="num"><strong>1,062</strong></td>
+      <td class="num"><strong>8,197</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<ul>
+  <li><strong>Balanced Coverage &amp; Dense Comparables:</strong> Every community is evenly represented (New Cairo 11.2%, New Capital 11.2%, Mostakbal City 11.0%, Madinaty 10.7%, Sheikh Zayed 10.3%, 6th of October 10.3%, El Shorouk 9.2%, New Heliopolis 8.1%, Al Rehab 7.1%, New Zayed 5.6%, October Gardens 5.2%). <strong>295 compounds have &ge;5 sale rows</strong> (164 have &ge;10), while <strong>hierarchical empirical-Bayes shrinkage (Compound &rarr; District &rarr; City + GPS proximity)</strong> stabilizes smaller compounds.</li>
+  <li><strong>100% Core Completeness &amp; Quarantine Audit:</strong> <code>price_egp</code>, <code>area_sqm</code>, <code>bedrooms</code>, <code>bathrooms</code>, <code>property_type</code>, <code>city</code>, <code>district</code>, <code>seller_type</code>, and <code>description</code> are <strong>100.0% populated</strong> with zero guessed values (<strong>5,163 labeled finishing rows</strong> across 4 tiers); <strong>536</strong> commercial/land/stale records were isolated in <code>quarantine.csv</code>.</li>
+  <li><strong>Forensically Clean CV Protocol:</strong> Unbuilt <code>under_construction</code> units and synthetic <code>/brochure_images/</code> 3D renders are excluded; downloaded images pass <strong>64-bit perceptual hash (<code>dHash</code>) deduplication</strong>, conflicting-label quarantine, corner watermark cropping, and <strong>CLIP zero-shot indoor-room verification</strong> before CNN training.</li>
+  <li><strong>Ethical Compliance:</strong> Honors <code>robots.txt</code> and polite delays (&ge;5s/request), avoids bypassing anti-bot firewalls, strips all personal broker/owner contact details (names, phones, emails), and restricts data strictly to academic research.</li>
+</ul>
+
+<h2>4. Methodology, Baselines &amp; Evaluation Strategy</h2>
+
+<div class="flow">
+  <div class="step">1. Team EDA &amp;<br>Leakage-Free Split</div>
+  <div class="arrow">&rarr;</div>
+  <div class="step">2. NPV Cash-Value<br>Normalization</div>
+  <div class="arrow">&rarr;</div>
+  <div class="step">3. Quantile Fair Range<br>+ Shrinkage &amp; SHAP</div>
+  <div class="arrow">&rarr;</div>
+  <div class="step">4. Fraud + Indoor CV<br>+ Area Yield Profile</div>
+  <div class="arrow">&rarr;</div>
+  <div class="step">5. Telegram Bot<br>(Grounded Tools)</div>
+</div>
+
+<div class="verdict-box">
+  <div class="v-card v-opp"><strong>Opportunity</strong><br>Asking NPV &lt; <code>P_low</code> (undervalued vs. comparable units; verified non-bait).</div>
+  <div class="v-card v-fair"><strong>Fair</strong><br>Asking NPV within <code>[P_low, P_high]</code> (aligned with local market fundamentals).</div>
+  <div class="v-card v-over"><strong>Overestimated</strong><br>Asking NPV &gt; <code>P_high</code> (overpriced above comparable units).</div>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>System Component</th>
+      <th>ML Task</th>
+      <th>Baseline Model</th>
+      <th>Candidate Models</th>
+      <th>Evaluation Metrics</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Fair-Price Range</strong></td>
+      <td>Quantile Regression</td>
+      <td>Hierarchical Compound/City Median</td>
+      <td>Ridge, Random Forest, XGBoost, LightGBM</td>
+      <td>MAE, MAPE, Interval Coverage, Pinball Loss (5-Fold + <code>GroupKFold</code>)</td>
+    </tr>
+    <tr>
+      <td><strong>Deal Verdict</strong></td>
+      <td>3-Class Classification</td>
+      <td>Fixed % Deviation Rule</td>
+      <td>Quantile / Conformal Interval Classifier</td>
+      <td>Macro-F1, Per-Class Precision &amp; Recall (hand-labeled test set)</td>
+    </tr>
+    <tr>
+      <td><strong>Fraud / Bait Ads</strong></td>
+      <td>Anomaly Detection</td>
+      <td>Rule-Based Price/DP Filter</td>
+      <td>Isolation Forest, LOF, Residual Z-Score</td>
+      <td>PR-AUC, Precision@K, Recall (~400 hand-labeled ads, Cohen&rsquo;s &kappa;)</td>
+    </tr>
+    <tr>
+      <td><strong>Photo Finishing</strong></td>
+      <td>3-Class Indoor CV</td>
+      <td>Majority Class / Zero-Shot CLIP</td>
+      <td>CLIP Linear Probe, EfficientNet-B0</td>
+      <td>Macro-F1, Accuracy, Confusion Matrix (<code>dHash</code>-deduped indoor set)</td>
+    </tr>
+    <tr>
+      <td><strong>Area Profiling</strong></td>
+      <td>Clustering</td>
+      <td>City Median Summary</td>
+      <td>K-Means, Gaussian Mixture (GMM)</td>
+      <td>Silhouette Score, Davies&ndash;Bouldin Index, Map Interpretability</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>5. Deployment Layer (Telegram Agent) &amp; 5-Month Schedule</h2>
+<p>
+  Users send a listing link, text, or room photos to a bilingual (Arabic/English) <strong>Telegram Bot</strong>. An LLM agent calls deterministic Python tools (<code>parse_ad</code>, <code>check_scope</code>, <code>npv_calculator</code>, <code>fair_verdict_shap</code>, <code>fraud_check</code>, <code>indoor_finishing_cv</code>, <code>area_yield_profile</code>). <strong>Safety guardrail:</strong> every numeric estimate comes strictly from the validated ML tools; the LLM only explains the result.
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Timeline</th>
+      <th>Phase</th>
+      <th>Concrete Deliverables</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Dec 2026</strong></td>
+      <td>Deep Scrape, EDA &amp; Ground Truth</td>
+      <td>~9,200-row dataset freeze, Team EDA notebook, <code>dHash</code>+CLIP indoor photo set, ~400 hand-labeled audit listings</td>
+    </tr>
+    <tr>
+      <td><strong>Jan 2027</strong></td>
+      <td>Core Valuation Verdict</td>
+      <td>NPV module, quantile models + hierarchical shrinkage, <code>GroupKFold</code> evaluation, SHAP explanations</td>
+    </tr>
+    <tr>
+      <td><strong>Feb 2027</strong></td>
+      <td>Fraud &amp; Indoor Photo CV</td>
+      <td>Anomaly-based fraud detector vs. rules + 3-class indoor finishing classifier &amp; ablation test</td>
+    </tr>
+    <tr>
+      <td><strong>Mar 2027</strong></td>
+      <td>Zones &amp; Telegram Bot</td>
+      <td>Rental-yield &amp; OSM accessibility clustering, FastAPI model server, tool-grounded Telegram assistant</td>
+    </tr>
+    <tr>
+      <td><strong>Apr 2027</strong></td>
+      <td>Testing &amp; Thesis</td>
+      <td>End-to-end evaluation, 10&ndash;15 person usability study, final graduation thesis &amp; defense presentation</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
